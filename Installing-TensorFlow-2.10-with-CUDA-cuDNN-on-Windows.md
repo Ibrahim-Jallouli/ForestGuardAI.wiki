@@ -1,4 +1,3 @@
-# Installing TensorFlow 2.10 with CUDA/cuDNN on Windows
 ## Overview
 TensorFlow 2.10 is the last version of TensorFlow that supports CUDA for GPU acceleration on Windows. However, installing TensorFlow 2.10 with CUDA/cuDNN on Windows can be tricky due to compatibility issues. Here's a step-by-step guide to get it working smoothly.
 
